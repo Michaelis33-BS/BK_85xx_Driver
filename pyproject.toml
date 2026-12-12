@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bk-precision-85xx"
+version = "1.0.0"
+description = "Native binary serial driver for B&K Precision legacy 8500-series DC electronic loads"
+readme = "README.md"
+requires-python = ">=3.8"
+authors = [{name = "Jeff Michaelis"}]
+dependencies = ["pyserial>=3.5"]
+classifiers = ["Programming Language :: Python :: 3", "Operating System :: OS Independent"]
+
+[project.scripts]
+bk85xx-test = "bk_precision_85xx.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["bk_precision_85xx*"]
